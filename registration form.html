@@ -6,9 +6,10 @@
     <script>
         function validate form(){
         var name=doucment.getElementById("name").value;
+        var surname=doucment.getElementById("surname").value;
          var email=doucment.getElementById("email").value;
          var password=doucment.getElementById("password").value;
-        if(name==""||email==""||password==""){
+        if(name==""||surname=""||email==""||password==""){
         alert("All fields are required!");
         return false;
         }
@@ -19,6 +20,7 @@
         <h2>Event registration form</h2>
         <form onsubmit="return validate form()">
             Name:<input type="text" id="name"><br><br>
+            Surname:<input type="text" id="surname"><br><br>
              Email:<input type="Email" id="Email"><br><br>
              Password:<input type="Password" id="Password"><br><br>
             <input type="submit" value="Register">
